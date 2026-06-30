@@ -1,0 +1,6 @@
+{
+  "name": "CivicLens AI",
+  "description": "A hyperlocal community issue reporter powered by Gemini Vision.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
